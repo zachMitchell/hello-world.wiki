@@ -4,4 +4,4 @@ Welcome to the hello-world wiki!
 [http://example.com blehXP] 
 <a href="http://example.com" title="hi, i'm bored :P">asdfasdfasdf</a>
 ''asdf''
-[[This should link to a wiki page|random page]]
+[[random page|This should link to a wiki page]]
