@@ -1,2 +1,4 @@
 ==hi==
 Github has quite a few options for wiki-formatting!! (This page was edited through the MediaWiki option)
+<br>
+That, and I learned about Wikipedia's shortcut domain today: "enwp.org" example: [enwp.org/Wikipedia Link to the wikipedia page]
